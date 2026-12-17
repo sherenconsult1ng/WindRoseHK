@@ -24,6 +24,8 @@ We provide independent, practical guidance to fund managers establishing new inv
 
 
 ## Key takeaways & digests
+[JingAn Case takeaway](https://github.com/sherenconsult1ng/WindRoseHK/blob/main/JianAn_Case_Compliance_Advisory.pdf)
+
 [Newsletter - November 2026 简体中文](https://github.com/sherenconsult1ng/WindRoseHK/blob/main/Newsletter%20-%20November%202026%20(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87).pdf)
 
 [Newsletter - November 2026](https://github.com/sherenconsult1ng/WindRoseHK/blob/main/Newsletter%20-%20November%202026.pdf)
